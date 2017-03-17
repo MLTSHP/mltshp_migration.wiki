@@ -4,9 +4,9 @@ These Are the FAQs, Folks
 ### What is MLKSHK v2 slack and why am I here?
 
 Once Andre and Amber announced that they were shutting MLKSHK down, a dedicated group of volunteer users came together to see if they could keep the site going under a new name - MLTSHP. (pronounced: Malt Shop!) This slack group has been created so that users could 
-Receive announcements and status updates on the project
-Volunteer to help, and
-Hang out with other cool people and increase our sense of community. 
+* Receive announcements and status updates on the project
+* Volunteer to help, and
+* Hang out with other cool people and increase our sense of community. 
 
 ### What is this "MLTSHP" you speak of?
 The new site could not continue with the old name or the old graphics due to various personal and legal concerns. We had to think of a new name and - after a brief discussion on slack - someone suggested the name MLTSHP and it seems to have stuck. 
@@ -16,14 +16,16 @@ When you log into slack, you will see a welcome message from Slackbot that will 
 https://github.com/mltshp/welcome
 
 ### What's the plan for transitioning MLKSHK to MLTSHP? Give me the short version.
-The current plan is to retain as much of the same functionality of the site as we can. Users should have access to all of their previous images, private shakes, comments, etc, and can keep the community going on MLTSHP. 
+The current plan is to retain as much of the same functionality of the site as we can. Users should have access to all of their previous images, private shakes, comments, etc, and can keep the community going on MLTSHP. There may be some sort of "Yes keep my stuff!" hurdle/button/choice as we move stuff from Point A to Point B.
 
 ### Will MLTSHP have exactly the same features and functionality as MLKSHK?
 That’s the general goal, but specific details are still being debated by the technical team. Any changes will be posted to the #announce channel as they are available. 
 
 ### Why not just join imgur/Tumblr/Reddit/etc.?
 There are a few reasons - for one, we are trying to save and maintain the close-knit community of users that has grown around MLKSHK, and the concern is that this community energy would dissipate and dissolve if we tried to merge with a larger site. 
+
 Other reasons are technical - in that we would lose some of the functionality we’ve grown used to, or that another site would have problems with us trying to import terabytes of existing images and associated metadata. 
+
 Lastly, it’s good to remember that Andre could have sold his existing code to someone else (and probably have it end up just another advertising/content distribution platform). But -instead - he gave that code to the volunteers in this community to take over, and that is a big deal. We try to honor the spirit in which MLKSHK was created by keeping it going in a by-us-for-us manner. 
 
 ### When are things happening?
@@ -53,5 +55,3 @@ You can join the #feature-requests channel on slack if you would like to make su
 
 ### Do I need to be in the github org to see the issues backlog that's linked to from the feature request spreadsheet?
 Nope! you can add issues at https://github.com/MLTSHP/mltshp_migration/issues
-     
-                           
