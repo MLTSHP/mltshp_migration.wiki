@@ -29,12 +29,12 @@ Lastly, it’s good to remember that Andre could have sold his existing code to 
 ### When are things happening?
 Because MLKSHK is shutting down soon, things are moving fast. Here are some of the milestones below: 
 
-03/25 - need to start domain name transfer (can take 2 weeks).
-04/01 - site disables uploads and starts the shutdown process. 
-04/13 - mlkshk.com domain name scheduled to expire.
-04/15 - last date we can get keys/passwords and still stay online. 
-05/01 - site is officially shut down.
-05/29 - current Let’s Encrypt SSL Certificate expires.
+- **March 25** - need to start domain name transfer (can take 2 weeks).
+- **April 1** - site disables uploads and starts the shutdown process. 
+- **April 13** - mlkshk.com domain name scheduled to expire.
+- **April 15** - last date we can get keys/passwords and still stay online. 
+- **May 1** - site is officially shut down.
+- **May 29** - current Let’s Encrypt SSL Certificate expires.
 
 ### Will there be a fund drive to raise money for MLTSHP?
 Once the team of volunteer coders makes some basic decisions and we come up with a budget, we will create many, loud, visible announcements - both here and on MLKSHK - asking people to come and support the new site. We will also be posting updates as to how close we are to our goal. 
