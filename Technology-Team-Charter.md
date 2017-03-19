@@ -41,7 +41,7 @@ We believe that we have the time __as well__ as the enduring interest to do this
 - Chuck Lauer Vose  / @vosechu / vosechu[at]gmail.com &mdash;<br/> Web dev (Ruby), Performance optimizations, HTML5/CSS3, JS 
 - Taylor Simpson <sup>[no relation]</sup> / @ilama / tjsimpson[at]gmail.com &mdash;<br/> Web dev (full stack)
 - Jason Simpson <sup>[no relation]</sup> / @jxyzn/@xiojason &mdash;<br/> mlkshk.jx.io, image & video transcoding, perl
-- Shane Doucette @shaniber / shaniber@gmail.com &mdash;<br/> System Administration / Server Wizardry - AWS / Digitalocean, Linux, Apache, Nginx, Varnish, MySQL, scripting, perl
+- Shane Doucette @shaniber / shaniber[at]gmail.com &mdash;<br/> System Administration / Server Wizardry - AWS / Digitalocean, Linux, Apache, Nginx, Varnish, MySQL, scripting, perl
 Developer support - Vagrant, Virtualbox, git, capistrano, Jenkins / Travis / CI.
 Technical user communication / documentation.
 - Travis Hardiman / @travis &mdash;<br/> Web dev (.Net, static), CSS/HTML/javascript, git, SQL
