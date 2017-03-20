@@ -30,7 +30,7 @@ We believe that we have the time __as well__ as the enduring interest to do this
 ##### Planning, resource allocation, technical tie-breaker &ndash;
 - Patrick Thomson / @importantshock / patrick.thomson[at]reconfigure.io
 
-##### Steering committee representative and stakeholder &ndash;
+##### Steering committee rep., Legal & Money concerns &ndash;
 - Jessamyn West / @jessamyn
 
 ##### Community Moderators / Helpers &ndash;
