@@ -17,7 +17,7 @@
 - In our code at https://github.com/MLTSHP or https://gitlab.com/MLTSHP
 
 ### Who we are
-The people listed below are committed to spending their free time working on mlkshk for the foreseeable future while striving to respect the values listed above. 
+The people listed below are committed to spending their free time working on mltshp for the foreseeable future while striving to respect the values listed above. 
 We believe that we have the time __as well__ as the enduring interest to do this for years.
 
 #### Leadership
