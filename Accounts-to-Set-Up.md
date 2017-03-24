@@ -5,9 +5,10 @@
   - for web hosting services
 * [ ] Amazon AWS Account for MLTSHP
   - for S3 services, mainly
-* [ ] Google Analytics
+* [x] Google Analytics
   - https://analytics.google.com/analytics/web/provision/?authuser=0#provision/SignUp/
   - Need owner account which will invite @vai, @vosechu, @bradchaote
+  - UA-96185399-1
 
 ## Maybe needed for 4/1
 
