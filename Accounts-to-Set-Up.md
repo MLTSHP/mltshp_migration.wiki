@@ -7,7 +7,7 @@
   - for S3 services, mainly
 * [x] Google Analytics
   - https://analytics.google.com/analytics/web/provision/?authuser=0#provision/SignUp/
-  - Need owner account which will invite @vai, @vosechu, @bradchaote
+  - Need owner account which will invite @vai, @vosechu, @bradchoate
   - UA-96185399-1
 
 ## Maybe needed for 4/1
