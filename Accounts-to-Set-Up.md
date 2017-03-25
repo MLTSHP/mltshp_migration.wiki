@@ -3,7 +3,7 @@
 * [x] Gitlab Account
 * [x] Linode Account
   - for web hosting services
-* [ ] Amazon AWS Account for MLTSHP
+* [x] Amazon AWS Account for MLTSHP
   - for S3 services, mainly
 * [x] Google Analytics
   - https://analytics.google.com/analytics/web/provision/?authuser=0#provision/SignUp/
@@ -24,5 +24,5 @@
   - @mltshp is trademarked
 * [x] Stripe.com Account
   - For subscription support / payout
-* [ ] Tumblr Account (or whatever the group would prefer)
+* [x] Tumblr Account (or whatever the group would prefer)
   - For a new blog home
