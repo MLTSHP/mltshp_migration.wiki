@@ -12,9 +12,9 @@
 
 ## Maybe needed for 4/1
 
-* [ ] Recaptcha setup
+* [x] Recaptcha setup
   - for signup page "not a bot" check
-* [ ] Postmark.com Account
+* [x] Postmark.com Account
   - for email notifications MLTSHP sends
 
 ## After 4/1
