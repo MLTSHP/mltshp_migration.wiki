@@ -39,7 +39,7 @@ Because MLKSHK is shutting down soon, things are moving fast. Here are some of t
 - **May 29** - current Let’s Encrypt SSL Certificate expires.
 
 ### Will there be a fund drive to raise money for MLTSHP?
-Once the team of volunteer coders makes some basic decisions and we come up with a budget, we will create many, loud, visible announcements - both here and on MLKSHK - asking people to come and support the new site. We will also be posting updates as to how close we are to our goal. 
+You blinked and missed it! We raised almost 3K which will go to start up costs and then into the MLTSHP bank account for future costs etc.
 
 ### How can I help?
 If you are technically savvy, feel free to join the MLTSHP GitHub at https://github.com/MLTSHP. Add your info to the technology team charter on the GitHub Welcome Repo.
