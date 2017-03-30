@@ -44,8 +44,8 @@ We believe that we have the time __as well__ as the enduring interest to do this
 - Shane Doucette @shaniber / shaniber[at]gmail.com &mdash;<br/> System Administration / Server Wizardry - AWS / Digitalocean, Linux, Apache, Nginx, Varnish, MySQL, scripting, perl
 Developer support - Vagrant, Virtualbox, git, capistrano, Jenkins / Travis / CI.
 Technical user communication / documentation.
-- Travis Hardiman / @travis &mdash;<br/> Web dev (.Net, static), CSS/HTML/javascript, git, SQL
-Jim Ashman @jim-ashman (slack) - (Web Dev, PM, biz/process analysis).  backend: php, mysql, frontend: css/html/javascript.  
+- Travis Hardiman / @travis [twitter + slack + mlkshk] / @dieseltravis [github] &mdash;<br/> Web dev (.Net, static), CSS, HTML, javascript, git, SQL
+- Jim Ashman @jim-ashman (slack) - (Web Dev, PM, biz/process analysis).  backend: php, mysql, frontend: css/html/javascript.  
 - Chris Cotter / @soupkills
 - Jeff Remer / @jeffremer &mdash;<br/> iOS/Objective-C, frontend web, a little backend web
 - Bill Turner / @billturner &mdash;<br/> web dev (ruby, angular, react), backend (postgres, mysql, linux - aws, digitalocean, etc)
