@@ -1,0 +1,38 @@
+### Setup / Configuration
+
+* [x] ["new" instance of site](http://new.mltshp.com/) for testing purposes
+* [x] Database export from MLKSHK
+* [ ] Complete S3 copy of MLKSHK to MLTSHP
+* [ ] Finish Stripe setup
+    - [ ] identify any new subscription options
+    - [ ] identify any custom payment options (donations, etc.)
+* [ ] Install letsencrypt SSL cert to [NodeBalancer](https://deliciousbrains.com/lets-encrypt-https-linode-nodebalancer/)
+* [ ] Create and install new Twitter API keys using MLTSHPHQ Twitter account
+* [ ] Put something on our [Tumblr blog](https://mltshphq.tumblr.com/)
+* [ ] Restore view stats from summary data; define better model for counting views
+* [ ] Review the list of featured shakes
+* [ ] [Determine license](https://github.com/MLTSHP/mltshp/issues/1) for Github project
+* [ ] Determine need for CDN service
+* [ ] Reconfigure for production site versus staging
+
+### Development
+
+* [ ] New user onboard process - on logging in with a user that existed in MLKSHK, offer to restore their content.
+* [ ] Lock down site so only authenticated users can view it. Perhaps allow limited access to (not sure if this is available to completely anonymous visitors or to people who create an account but haven't subscribed yet):
+    - popular page
+    - first page of each shake / user page
+* [ ] Image hotlinking prevention (with allowance to certain whitelisted services - Slack, Google, etc)
+* [ ] Merge [new browser plugin binaries pull request](https://github.com/MLTSHP/mltshp/pull/8)
+* [ ] Decide on vocabulary for site ("shake" vs "shop", etc.) and apply to site templates
+* [ ] Merge [binfiles pull request](https://github.com/MLTSHP/mltshp/pull/4)
+* [ ] Configure app for [newrelic](https://rpm.newrelic.com/accounts/1598115/applications/setup#)
+* [ ] Setup continuous integration tests with Travis CI
+
+### Operations
+
+* [ ] Documentation for site operations
+    - [ ] Deployment process
+    - [ ] Rollback process
+    - [ ] Database restore process
+* [ ] Make sure Linode availability alerts are going to the right people
+* [ ] Point "mltshp.com" to Linode NodeBalancer (do this last!)
