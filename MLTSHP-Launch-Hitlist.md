@@ -2,7 +2,7 @@
 
 * [x] ["new" instance of site](http://new.mltshp.com/) for testing purposes
 * [x] Database export from MLKSHK
-* [ ] Complete S3 copy of MLKSHK to MLTSHP
+* [ ] Complete S3 copy of MLKSHK to MLTSHP (_in progress_)
 * [ ] Finish Stripe setup
     - [ ] identify any new subscription options
     - [ ] identify any custom payment options (donations, etc.)
