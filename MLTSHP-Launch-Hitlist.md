@@ -2,7 +2,7 @@
 
 * [x] ["new" instance of site](http://new.mltshp.com/) for testing purposes
 * [x] Database export from MLKSHK
-* [ ] Complete S3 copy of MLKSHK to MLTSHP (_in progress_)
+* [x] Complete S3 copy of MLKSHK to MLTSHP (_in progress_)
 * [ ] Finish Stripe setup
     - [ ] identify any new subscription options
     - [ ] identify any custom payment options (donations, etc.)
@@ -11,9 +11,9 @@
 * [ ] Put something on our [Tumblr blog](https://mltshphq.tumblr.com/)
 * [ ] Restore view stats from summary data; define better model for counting views
 * [ ] Review the list of featured shakes
-* [ ] [Determine license](https://github.com/MLTSHP/mltshp/issues/1) for Github project
-* [ ] Determine need for CDN service
-* [ ] Reconfigure for production site versus staging
+* [x] [Determine license](https://github.com/MLTSHP/mltshp/issues/1) for Github project
+* [x] Determine need for CDN service (we need it to curb cost of S3 data transfers)
+* [ ] Reconfigure for production site versus staging `s/new\.//g`
 
 ### Development
 
@@ -22,7 +22,7 @@
     - popular page
     - first page of each shake / user page
 * [ ] Image hotlinking prevention (with allowance to certain whitelisted services - Slack, Google, etc)
-* [ ] Merge [new browser plugin binaries pull request](https://github.com/MLTSHP/mltshp/pull/8)
+* [x] Merge [new browser plugin binaries pull request](https://github.com/MLTSHP/mltshp/pull/8)
 * [ ] Decide on vocabulary for site ("shake" vs "shop", etc.) and apply to site templates
 * [ ] Merge [binfiles pull request](https://github.com/MLTSHP/mltshp/pull/4)
 * [ ] Configure app for [newrelic](https://rpm.newrelic.com/accounts/1598115/applications/setup#)
