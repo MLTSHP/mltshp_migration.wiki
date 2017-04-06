@@ -2,12 +2,12 @@
 
 * [x] ["new" instance of site](http://new.mltshp.com/) for testing purposes
 * [x] Database export from MLKSHK
-* [x] Complete S3 copy of MLKSHK to MLTSHP (_in progress_)
+* [x] Complete S3 copy of MLKSHK to MLTSHP
 * [ ] Finish Stripe setup
     - [ ] identify any new subscription options
     - [ ] identify any custom payment options (donations, etc.)
 * [ ] Install letsencrypt SSL cert to [NodeBalancer](https://deliciousbrains.com/lets-encrypt-https-linode-nodebalancer/)
-* [ ] Create and install new Twitter API keys using MLTSHPHQ Twitter account
+* [x] ~Create~ and install new Twitter API keys using MLTSHPHQ Twitter account
 * [ ] Put something on our [Tumblr blog](https://mltshphq.tumblr.com/)
 * [ ] Restore view stats from summary data; define better model for counting views
 * [ ] Review the list of featured shakes
@@ -23,16 +23,17 @@
     - first page of each shake / user page
 * [ ] Image hotlinking prevention (with allowance to certain whitelisted services - Slack, Google, etc)
 * [x] Merge [new browser plugin binaries pull request](https://github.com/MLTSHP/mltshp/pull/8)
-* [ ] Decide on vocabulary for site ("shake" vs "shop", etc.) and apply to site templates
+* [x] Decide on vocabulary for site ("shake" vs "shop") -- we're sticking with "shake"
 * [ ] Merge [binfiles pull request](https://github.com/MLTSHP/mltshp/pull/4)
-* [ ] Configure app for [newrelic](https://rpm.newrelic.com/accounts/1598115/applications/setup#)
+* [x] Configure app for [newrelic](https://rpm.newrelic.com/accounts/1598115/applications/setup#)
+* [x] Configure Docker Cloud for automated Docker image builds
 * [ ] Setup continuous integration tests with Travis CI
 
 ### Operations
 
-* [ ] Documentation for site operations
-    - [ ] Deployment process
-    - [ ] Rollback process
+* [ ] Documentation for site operations - [https://gitlab.com/mltshp/deployment/wikis/run-book]()
+    - [x] Deployment process
+    - [x] Rollback process
     - [ ] Database restore process
-* [ ] Make sure Linode availability alerts are going to the right people
+* [x] Make sure Linode availability alerts are going to the right people
 * [ ] Point "mltshp.com" to Linode NodeBalancer (do this last!)
