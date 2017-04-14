@@ -3,8 +3,8 @@
 * [ ] Finish Stripe setup
     - [ ] identify any new subscription options
     - [ ] identify any custom payment options (donations, etc.)
+    - [x] Bank account
 * [ ] Install letsencrypt SSL cert to [NodeBalancer](https://deliciousbrains.com/lets-encrypt-https-linode-nodebalancer/)
-* [ ] Put something on our [Tumblr blog](https://mltshphq.tumblr.com/)
 * [ ] Restore view stats from summary data; define better model for counting views
 * [ ] Review the list of featured shakes
 * [ ] Reconfigure for production site versus staging `s/new\.//g`
@@ -14,6 +14,7 @@
 * [x] ~Create~ and install new Twitter API keys using MLTSHPHQ Twitter account
 * [x] [Determine license](https://github.com/MLTSHP/mltshp/issues/1) for Github project
 * [x] Determine need for CDN service (we need it to curb cost of S3 data transfers)
+* [x] Put something on our [Tumblr blog](https://mltshphq.tumblr.com/)
 
 ### Development
 
@@ -31,8 +32,8 @@
 ### Operations
 
 * [ ] Documentation for site operations - [https://gitlab.com/mltshp/deployment/wikis/run-book]()
+    - [ ] Database restore process
     - [x] Deployment process
     - [x] Rollback process
-    - [ ] Database restore process
-* [x] Make sure Linode availability alerts are going to the right people
 * [ ] Point "mltshp.com" to Linode NodeBalancer (do this last!)
+* [x] Make sure Linode availability alerts are going to the right people
