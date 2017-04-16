@@ -23,7 +23,7 @@
     - popular page
     - first page of each shake / user page
 * [ ] Image hotlinking prevention (with allowance to certain whitelisted services - Slack, Google, etc)
-* [ ] Setup continuous integration tests with Travis CI (_in progress_)
+* [x] Setup continuous integration tests with Travis CI
 * [x] Merge [new browser plugin binaries pull request](https://github.com/MLTSHP/mltshp/pull/8)
 * [x] Decide on vocabulary for site ("shake" vs "shop") -- we're sticking with "shake"
 * [x] Configure app for [newrelic](https://rpm.newrelic.com/accounts/1598115/applications/setup#)
