@@ -1,13 +1,12 @@
 ### Setup / Configuration
 
-* [ ] Finish Stripe setup
-    - [ ] identify any new subscription options
-    - [ ] identify any custom payment options (donations, etc.)
-    - [x] Bank account
-* [ ] Install letsencrypt SSL cert to [NodeBalancer](https://deliciousbrains.com/lets-encrypt-https-linode-nodebalancer/)
 * [ ] Restore view stats from summary data; define better model for counting views
-* [ ] Review the list of featured shakes
 * [ ] Reconfigure for production site versus staging `s/new\.//g`
+* [x] Finish Stripe setup
+    - [x] identify any new subscription options
+    - [x] identify any custom payment options (donations, etc.)
+    - [x] Bank account
+* [x] Install letsencrypt SSL cert to [NodeBalancer](https://deliciousbrains.com/lets-encrypt-https-linode-nodebalancer/)
 * [x] ["new" instance of site](http://new.mltshp.com/) for testing purposes
 * [x] Database export from MLKSHK
 * [x] Complete S3 copy of MLKSHK to MLTSHP
@@ -31,9 +30,13 @@
 
 ### Operations
 
-* [ ] Documentation for site operations - [https://gitlab.com/mltshp/deployment/wikis/run-book]()
-    - [ ] Database restore process
+* [ ] Point "mltshp.com" to Linode NodeBalancer (do this last!)
+* [x] Documentation for site operations - [https://gitlab.com/mltshp/deployment/wikis/run-book]()
+    - [x] Database restore process (doc: use Linode's backup restore process from their automated daily backup)
     - [x] Deployment process
     - [x] Rollback process
-* [ ] Point "mltshp.com" to Linode NodeBalancer (do this last!)
 * [x] Make sure Linode availability alerts are going to the right people
+
+## Post Launch
+
+* [ ] Review the list of featured shakes
