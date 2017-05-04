@@ -12,16 +12,16 @@
 * [x] Complete S3 copy of MLKSHK to MLTSHP
 * [x] ~Create~ and install new Twitter API keys using MLTSHPHQ Twitter account
 * [x] [Determine license](https://github.com/MLTSHP/mltshp/issues/1) for Github project
-* [x] Determine need for CDN service (we need it to curb cost of S3 data transfers)
+* [x] CDN service configured (Cloudflare + Varnish cache at Linode)
 * [x] Put something on our [Tumblr blog](https://mltshphq.tumblr.com/)
 
 ### Development
 
-* [ ] New user onboard process - on logging in with a user that existed in MLKSHK, offer to restore their content. (_in progress_)
-* [ ] Lock down site so only authenticated users can view it. Perhaps allow limited access to (not sure if this is available to completely anonymous visitors or to people who create an account but haven't subscribed yet):
+* [ ] Fix view stats and update them for all shared files in the MLKSHK data
+* [x] New user onboard process - on logging in with a user that existed in MLKSHK, offer to restore their content.
+* [x] Lock down site so only authenticated users can view it. Perhaps allow limited access to (not sure if this is available to completely anonymous visitors or to people who create an account but haven't subscribed yet):
     - popular page
-    - first page of each shake / user page
-* [ ] Image hotlinking prevention (with allowance to certain whitelisted services - Slack, Google, etc)
+    - first page of each shake / user page (still need to allow this)
 * [x] Setup continuous integration tests with Travis CI
 * [x] Merge [new browser plugin binaries pull request](https://github.com/MLTSHP/mltshp/pull/8)
 * [x] Decide on vocabulary for site ("shake" vs "shop") -- we're sticking with "shake"
