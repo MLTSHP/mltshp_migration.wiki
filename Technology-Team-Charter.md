@@ -30,6 +30,12 @@ We believe that we have the time __as well__ as the enduring interest to do this
 ##### Planning, resource allocation, technical tie-breaker &ndash;
 - Patrick Thomson / @importantshock / patrick.thomson[at]reconfigure.io
 
+##### Design, assets, swag &ndash;
+- Al Rotches / @heyitsal / mltshp[at]aldesigns.com
+
+##### Front-end &ndash;
+- Scott Vandehey / @spaceninja / scott[at]spaceninja.com
+
 ##### Steering committee rep., Legal & Money concerns &ndash;
 - Jessamyn West / @jessamyn
 
