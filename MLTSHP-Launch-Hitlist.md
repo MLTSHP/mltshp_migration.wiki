@@ -1,6 +1,6 @@
 ### Setup / Configuration
 
-* [ ] Restore view stats from summary data; define better model for counting views
+* [ ] Restore view stats from summary data
 * [ ] Reconfigure for production site versus staging `s/new\.//g`
 * [x] Finish Stripe setup
     - [x] identify any new subscription options
@@ -17,7 +17,7 @@
 
 ### Development
 
-* [ ] Fix view stats and update them for all shared files in the MLKSHK data
+* [ ] Fix view stats for members
 * [x] New user onboard process - on logging in with a user that existed in MLKSHK, offer to restore their content.
 * [x] Lock down site so only authenticated users can view it. Perhaps allow limited access to (not sure if this is available to completely anonymous visitors or to people who create an account but haven't subscribed yet):
     - popular page
