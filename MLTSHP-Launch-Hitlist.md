@@ -17,7 +17,8 @@
 
 ### Development
 
-* [ ] Refresh site graphics for Retina resolution and licensed character art.
+* [x] Refresh site graphics for Retina resolution and licensed character art.
+* [x] Update terms of service
 * [x] Fix view stats for members
 * [x] Update site design to be more mobile friendly (responsive design).
 * [x] New user onboard process - on logging in with a user that existed in MLKSHK, offer to restore their content.
