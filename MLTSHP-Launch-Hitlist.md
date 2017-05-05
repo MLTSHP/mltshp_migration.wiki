@@ -17,7 +17,9 @@
 
 ### Development
 
+* [ ] Refresh site graphics for Retina resolution and licensed character art.
 * [x] Fix view stats for members
+* [x] Update site design to be more mobile friendly (responsive design).
 * [x] New user onboard process - on logging in with a user that existed in MLKSHK, offer to restore their content.
 * [x] Lock down site so only authenticated users can view it. Perhaps allow limited access to (not sure if this is available to completely anonymous visitors or to people who create an account but haven't subscribed yet):
     - popular page
